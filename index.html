@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OutcomeAtlas | Discover Your Future</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f7f8fc;color:#17233d}
+header{background:#fff;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;box-shadow:0 3px 15px #17233d10}
+.logo{font-size:25px;font-weight:800;color:#263e83}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{text-decoration:none;color:#34415c;font-weight:600;font-size:14px}
+nav a:hover{color:#596fe5}
+.hero{padding:85px 8%;background:linear-gradient(120deg,#142b59,#4058a5,#7868d9);color:white;display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:35px}
+.hero small{letter-spacing:3px;color:#cbd7ff;font-weight:bold}
+.hero h1{font-size:clamp(38px,6vw,65px);line-height:1.12;margin:20px 0}
+.hero h1 span{color:#a9c5ff}
+.hero p{font-size:17px;color:#e0e7ff;max-width:580px;line-height:1.8}
+.btn{display:inline-block;padding:14px 23px;background:#fff;color:#263e83;text-decoration:none;border-radius:9px;font-weight:bold;margin-top:25px}
+.btn:hover{background:#e5eaff}
+.hero-box{background:#ffffff18;border:1px solid #ffffff45;border-radius:22px;padding:35px;text-align:center}
+.hero-box .emoji{font-size:65px;margin-bottom:15px}
+.hero-box h2{font-size:23px;margin-bottom:10px}
+.hero-box p{font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);padding:30px 7%;background:white;text-align:center;gap:15px}
+.stats strong{font-size:25px;color:#536de8}
+.stats p{font-size:13px;color:#66718a}
+section{padding:70px 7%}
+.heading{text-align:center;max-width:700px;margin:0 auto 38px}
+.heading small{color:#596fe5;font-weight:bold;letter-spacing:2px}
+.heading h2{font-size:34px;color:#1c315d;margin:12px 0}
+.heading p{color:#6a758c;line-height:1.7}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:white;padding:28px;border:1px solid #e7eaf2;border-radius:17px;text-decoration:none;color:inherit;transition:.25s;display:block}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 30px #243c7918;border-color:#b9c5ff}
+.card .emoji{font-size:37px}
+.card h3{font-size:21px;color:#263e83;margin:14px 0 9px}
+.card p{color:#68758c;font-size:14px;line-height:1.7;min-height:48px}
+.card strong{display:inline-block;color:#536de8;margin-top:17px;font-size:14px}
+.about{background:white;text-align:center}
+.about p{max-width:780px;margin:auto;color:#68758c;line-height:1.9}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{background:white;border-radius:14px;padding:23px}
+.step b{font-size:28px;color:#596fe5}
+.step h3{margin:10px 0;color:#263e83}
+.step p{font-size:14px;color:#68758c;line-height:1.7}
+.search-area{background:#edf1ff;text-align:center}
+.searchbox{display:flex;max-width:600px;margin:25px auto 0;gap:10px}
+.searchbox input{flex:1;min-width:0;padding:15px;border:1px solid #d5dced;border-radius:8px;font-size:15px}
+.searchbox button{padding:14px 23px;background:#536de8;color:white;border:0;border-radius:8px;font-weight:bold;cursor:pointer}
+#message{margin-top:15px;color:#344ec3}
+.cta{background:linear-gradient(120deg,#263c7b,#6878d6);color:white;text-align:center}
+.cta h2{font-size:34px;margin:12px}
+.cta p{color:#e2e7ff}
+footer{background:#14213d;color:white;padding:38px 7%;text-align:center}
+footer p{color:#c4cde2;margin:12px 0;font-size:14px}
+footer a{color:#e1e8ff;text-decoration:none;margin:0 9px}
+@media(max-width:850px){
+.hero{grid-template-columns:1fr}
+.cards{grid-template-columns:repeat(2,1fr)}
+.steps{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:550px){
+header{justify-content:center}
+nav{justify-content:center;gap:12px}
+.hero{padding:55px 7%}
+.cards,.steps{grid-template-columns:1fr}
+.stats{grid-template-columns:repeat(2,1fr)}
+.heading h2{font-size:27px}
+.searchbox{flex-direction:column}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">✦ OutcomeAtlas</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="career.html">Careers</a>
+        <a href="opportunities.html">Internships</a>
+        <a href="skills.html">Skills</a>
+        <a href="opportunities.html">Opportunities</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <small>YOUR FUTURE STARTS HERE</small>
+        <h1>Explore your future.<br><span>Discover your opportunities.</span></h1>
+        <p>
+            Learn new skills, discover career paths, explore scholarships
+            and find opportunities to build the future you want.
+            Everything starts with one step.
+        </p>
+        <a href="#explore" class="btn">Explore Your Opportunities →</a>
+    </div>
+
+    <div class="hero-box">
+        <div class="emoji">🎓 🚀 💡</div>
+        <h2>Your Future. Your Journey.</h2>
+        <p>Discover. Learn. Prepare. Achieve.</p>
+    </div>
+</section>
+
+<div class="stats">
+    <div><strong>06</strong><p>Discovery Categories</p></div>
+    <div><strong>20+</strong><p>Learning Directions</p></div>
+    <div><strong>24/7</strong><p>Explore Anytime</p></div>
+    <div><strong>∞</strong><p>Possibilities</p></div>
+</div>
+
+<section class="about">
+    <div class="heading">
+        <small>WELCOME TO OUTCOMEATLAS</small>
+        <h2>Your roadmap to new possibilities</h2>
+    </div>
+    <p>
+        OutcomeAtlas helps students understand education, careers,
+        internships and skill development. Explore each category,
+        understand its benefits and visit useful official websites
+        to take your next step.
+    </p>
+</section>
+
+<section id="explore">
+    <div class="heading">
+        <small>DISCOVER YOUR PATH</small>
+        <h2>Explore. Learn. Grow.</h2>
+        <p>Select a category to discover detailed information,
+        useful resources and your next steps.</p>
+    </div>
+
+    <div class="cards">
+
+        <a class="card" href="education.html">
+            <div class="emoji">🎓</div>
+            <h3>Education</h3>
+            <p>Explore online courses, scholarships, colleges and higher education.</p>
+            <strong>Explore Education →</strong>
+        </a>
+
+        <a class="card" href="career.html">
+            <div class="emoji">💼</div>
+            <h3>Careers</h3>
+            <p>Discover IT careers, government jobs, private jobs and career paths.</p>
+            <strong>Explore Careers →</strong>
+        </a>
+
+        <a class="card" href="opportunities.html">
+            <div class="emoji">🚀</div>
+            <h3>Internships</h3>
+            <p>Understand internship types, practical experience and learning benefits.</p>
+            <strong>Explore Internships →</strong>
+        </a>
+
+        <a class="card" href="skills.html">
+            <div class="emoji">🧠</div>
+            <h3>Skills</h3>
+            <p>Develop technical, communication and professional skills.</p>
+            <strong>Explore Skills →</strong>
+        </a>
+
+        <a class="card" href="opportunities.html">
+            <div class="emoji">🏆</div>
+            <h3>Opportunities</h3>
+            <p>Discover workshops, competitions, projects and challenges.</p>
+            <strong>Explore Opportunities →</strong>
+        </a>
+
+        <a class="card" href="education.html">
+            <div class="emoji">📚</div>
+            <h3>Learning Resources</h3>
+            <p>Find learning platforms, useful study materials and online resources.</p>
+            <strong>Explore Resources →</strong>
+        </a>
+
+    </div>
+</section>
+
+<section class="search-area">
+    <div class="heading">
+        <small>FIND YOUR DIRECTION</small>
+        <h2>What are you looking for?</h2>
+        <p>Search for a course, career, skill or opportunity.</p>
+    </div>
+
+    <div class="searchbox">
+        <input id="searchInput" type="text"
+        placeholder="Example: Python, scholarship, career...">
+        <button onclick="searchSite()">Search →</button>
+    </div>
+    <p id="message"></p>
+</section>
+
+<section>
+    <div class="heading">
+        <small>YOUR JOURNEY</small>
+        <h2>Four steps towards your future</h2>
+    </div>
+
+    <div class="steps">
+        <div class="step">
+            <b>01</b>
+            <h3>Explore</h3>
+            <p>Discover areas that match your interests.</p>
+        </div>
+        <div class="step">
+            <b>02</b>
+            <h3>Understand</h3>
+            <p>Learn about options, requirements and benefits.</p>
+        </div>
+        <div class="step">
+            <b>03</b>
+            <h3>Prepare</h3>
+            <p>Build knowledge and practise useful skills.</p>
+        </div>
+        <div class="step">
+            <b>04</b>
+            <h3>Take Action</h3>
+            <p>Visit official websites and explore your next step.</p>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Your future is full of possibilities.</h2>
+    <p>Start discovering what you can achieve.</p>
+    <a href="#explore" class="btn">Start Exploring →</a>
+</section>
+
+<footer>
+    <h2>✦ OutcomeAtlas</h2>
+    <p>Explore your future. Discover your opportunities.</p>
+    <p>
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="career.html">Careers</a>
+        <a href="skills.html">Skills</a>
+        <a href="opportunities.html">Opportunities</a>
+    </p>
+    <p>© 2026 OutcomeAtlas. Learn, explore and grow.</p>
+</footer>
+
+<script>
+function searchSite(){
+    const value=document.getElementById("searchInput").value.toLowerCase().trim();
+    const message=document.getElementById("message");
+
+    if(!value){
+        message.textContent="Please enter something to search.";
+        return;
+    }
+
+    if(/education|course|scholarship|college|study/.test(value)){
+        location.href="education.html";
+    }else if(/career|job|software|government|private/.test(value)){
+        location.href="career.html";
+    }else if(/internship|workshop|competition|project/.test(value)){
+        location.href="opportunities.html";
+    }else if(/skill|python|communication|technical/.test(value)){
+        location.href="skills.html";
+    }else if(/resource|learning|nptel/.test(value)){
+        location.href="education.html";
+    }else{
+        message.textContent="No matching category found. Try Career, Education, Skills or Internship.";
+    }
+}
+</script>
+
+</body>
+</html>
